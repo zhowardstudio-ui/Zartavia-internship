@@ -5,6 +5,13 @@ import "slick-carousel/slick/slick-theme.css";
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import AOS from "aos";
+import "aos/dist/aos.css";
+
+AOS.init({
+  duration: 400,
+  once: false,
+});
 
 ReactDOM.render(
   <React.StrictMode>
