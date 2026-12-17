@@ -88,7 +88,7 @@ return (
 <div className="row">
   <div className="col-lg-12">
     <div className="text-center">
-      <h2>New Items</h2>
+      <h2 data-aos="fade">New Items</h2>
       <div className="small-border bg-color-2"></div>
     </div>
   </div>
@@ -97,7 +97,7 @@ return (
       <div className="visually-hidden" role="status">
         Loading new items...
       </div>
-      <div className="col-12" aria-hidden="true">
+      <div className="col-12" aria-hidden="true" data-aos="fade">
 <Slider {...sliderSettings}>
   {Array.from({ length: skeletonCount }, (_, index) => (
 <div key={`skeleton-${index}`} className="px-2">
@@ -134,7 +134,7 @@ return (
     </div>
   )}
   {!loading && !error && items.length > 0 && (
-    <div className="col-12">
+    <div className="col-12" data-aos="fade">
       <Slider {...sliderSettings}>
         {items.map((item) => (
           <div key={item.id} className="px-2">

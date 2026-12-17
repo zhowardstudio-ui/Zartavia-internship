@@ -68,7 +68,7 @@ const HotCollections = () => {
         <div className="row">
           <div className="col-lg-12">
             <div className="text-center">
-              <h2>Hot Collections</h2>
+              <h2 data-aos="fade">Hot Collections</h2>
               <div className="small-border bg-color-2"></div>
             </div>
           </div>
@@ -77,7 +77,7 @@ const HotCollections = () => {
               <div className="visually-hidden" role="status">
                 Loading hot collections...
               </div>
-              <div className="col-12" aria-hidden="true">
+              <div className="col-12" aria-hidden="true" data-aos="fade">
                 <Slider {...sliderSettings}>
                   {Array.from({ length: skeletonCount }, (_, index) => (
                     <div key={`skeleton-${index}`} className="px-2">
@@ -110,7 +110,7 @@ const HotCollections = () => {
             </div>
           )}
           {!loading && !error && collections.length > 0 && (
-            <div className="col-12">
+            <div className="col-12" data-aos="fade">
               <Slider {...sliderSettings}>
                 {collections.map((collection) => (
                   <div key={collection.id} className="px-2">

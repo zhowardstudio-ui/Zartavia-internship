@@ -58,7 +58,7 @@ return (
   <div className="row">
   <div className="col-lg-12">
 <div className="text-center">
-  <h2>Top Sellers</h2>
+  <h2 data-aos="fade">Top Sellers</h2>
   <div className="small-border bg-color-2"></div>
 </div>
 </div>
@@ -68,7 +68,7 @@ return (
       Loading top sellers...
     </div>
     <div className="col-md-12" aria-hidden="true">
-      <ol className="author_list">
+      <ol className="author_list" data-aos="fade">
         {Array.from({ length: 12 }, (_, index) => (
           <li key={`seller-skeleton-${index}`}>
             <div className="author_list_pp">
@@ -96,7 +96,7 @@ return (
 )}
 {!loading && !error && sellers.length > 0 && (
     <div className="col-md-12">
-    <ol className="author_list">
+    <ol className="author_list" data-aos="fade">
   {sellers.map((seller) => (
 <li key={seller.id}>
   <div className="author_list_pp">
